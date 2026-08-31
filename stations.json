@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Favoriten",
+    "type": "folder",
+    "children": []
+  },
+  {
+    "name": "Deutschland",
+    "type": "folder",
+    "children": [
+      {
+        "name": "Pop",
+        "type": "folder",
+        "children": []
+      },
+      {
+        "name": "Nachrichten",
+        "type": "folder",
+        "children": []
+      }
+    ]
+  }
+]
